@@ -10,3 +10,4 @@ Erster Inhalt dieses Wikis ist der Inhalt der ursprünglichen Readme-Datei, aufg
 1. [Die Anzeigen](Die-Anzeigen)
 1. [Netzwerkmodus](Netzwerkmodus)
 
+![Player character](https://raw.githubusercontent.com/Raffo84/OpenGL-WinterGames-2005/main/Avatar0.gif)
