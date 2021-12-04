@@ -4,9 +4,9 @@ Willkommen zu den **OpenGL WinterGames 2005!**
 
 Erster Inhalt dieses Wikis ist der Inhalt der ursprünglichen Readme-Datei, aufgeteilt auf mehrere Seiten:
 
-* [Die Anzeigen](Die-Anzeigen)
-* [Die Menüs](Die-Menüs)
-* [Die Spielmodi](Die-Spielmodi)
-* [Die Steuerung](Die-Steuerung)
-* [Netzwerkmodus](Netzwerkmodus)
+1. [Die Menüs](Die-Menüs)
+1. [Die Steuerung](Die-Steuerung)
+1. [Die Spielmodi](Die-Spielmodi)
+1. [Die Anzeigen](Die-Anzeigen)
+1. [Netzwerkmodus](Netzwerkmodus)
 
